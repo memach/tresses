@@ -1,0 +1,76 @@
+#i1 {
+    list-style: none;
+    display: inline-flex;
+    font-size: 30px;
+    position: absolute;
+}
+#d2{
+    background-color: burlywood;
+    color: white;
+    height: 25%;
+    width: 70%; 
+    font-size: 30px;
+    z-index: 2;
+    margin-left: 10%;
+    margin-top: 5%;
+    align-content: center;
+    border: 2px solid green;
+    border-radius: 20px 0px;
+    position: absolute;
+}
+.c1{
+    display: none;
+    list-style: none;
+   }
+li{
+    padding: 10px;
+}
+#i1 li:hover .c1{
+    display: block;
+    cursor: pointer;
+    font-family: 'Segoe UI';
+    background: transparent;
+    position: absolute;
+}
+ul ul li {
+    border: 3px solid white;
+    border-radius: 10px;
+    background-color: beige;
+    color: blue;
+    position: absolute;
+}
+body {
+    background-color: rgb(155, 152, 149);
+    color: white;
+    height: 5%;
+    width: 100%; 
+    z-index: 1;
+    position: absolute;
+}
+ul li{
+ border: 3px blue;
+ border-radius: 10px 10px 0px 0px;   
+ background-color: palegoldenrod;
+ position: absolute;
+}
+#d1{
+    position: absolute;
+    left: 0%;
+    width: 40%;
+    height: 60%;
+    top: 15%;
+    background-color: beige;
+    color: blue;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   }
+
+#d3{
+    position: absolute;
+    left: 70%;
+    width: 20%;
+    top: 20%;
+    height: 50%;
+    background-color: rgb(194, 79, 123);
+    color: rgb(240, 240, 241);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   }

@@ -1,0 +1,53 @@
+#men ul{	
+	display: flex;
+	list-style: none;
+    font-size: 40px;
+    color: white;
+   
+    } 
+
+.c1 {
+    display: none;
+}
+
+#men ul li:hover .c1 {	
+    display: block;
+    color: blue;
+    position: absolute;
+    transition: 0.5s;
+ } 
+
+#men .c1 ul{
+    display: block;
+}
+li {
+    color: blue;
+    background-color: paleturquoise;
+    border-radius: 20px 0px;
+    padding: 10px;
+    border: 2px solid white;
+}
+#men:first-child{
+    margin-left: 200px;
+}
+.d1 {
+    display: none;
+}
+#men ul ul li:hover .d1 {	
+    display: block;
+    font-size: 16px;
+    color: blue;
+    position: absolute;
+    float: right;
+ } 
+
+#men .d1 ul{
+    display: block;
+}
+ul li:hover {
+cursor: pointer;
+background-color: none;
+} 
+ul ul li:hover {
+cursor: pointer;
+} 
